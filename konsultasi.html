@@ -1,16 +1,46 @@
-<header class="navbar">
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Konsultasikan kebutuhan pembuatan website bersama tim SEVENORA." />
+  <title>Konsultasi — SEVENORA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
     <div class="container nav-content">
-      <a href="index.html" class="logo">
-        <img src="images/sevenora.jpeg" alt="Logo SEVENORA" class="logo-img" />
-      </a>
+      <a href="index.html" class="logo" aria-label="SEVENORA - Beranda"><img src="images/sevenora.jpeg" alt="Logo SEVENORA" class="logo-img" /></a>
       <nav id="nav-menu">
-        <a href="index.html">Beranda</a>
-        <a href="tentang.html">Tentang</a>
-        <a href="layanan.html">Layanan</a>
-        <a href="portofolio.html">Portofolio</a>
-        <a href="tim.html">Tim Kami</a>
-        <a href="konsultasi.html" class="btn-nav aktif">Mulai Konsultasi</a>
+        <a href="index.html">Beranda</a><a href="tentang.html">Tentang</a><a href="layanan.html">Layanan</a><a href="portofolio.html">Portofolio</a><a href="tim.html">Tim Kami</a><a href="konsultasi.html" class="btn-nav aktif">Mulai Konsultasi</a>
       </nav>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu">☰</button>
     </div>
   </header>
+  <main>
+    <section class="page-header"><div class="container"><h1>Mulai Konsultasi</h1><p>Ceritakan kebutuhan website Anda. Formulir ini akan membuka WhatsApp untuk mengirim pesan kepada tim kami.</p></div></section>
+    <section class="section">
+      <div class="container">
+        <form class="form-box" id="form-konsultasi">
+          <div class="form-group"><label for="nama">Nama</label><input id="nama" name="nama" type="text" autocomplete="name" required /></div>
+          <div class="form-group"><label for="usaha">Nama usaha / bisnis</label><input id="usaha" name="usaha" type="text" autocomplete="organization" /></div>
+          <div class="form-group">
+            <label for="paket">Paket yang diminati</label>
+            <select id="paket" name="paket" required>
+              <option value="">Pilih paket</option>
+              <option value="Landing Page UMKM">Landing Page UMKM</option>
+              <option value="Company Profile">Company Profile</option>
+              <option value="Katalog Digital & Custom">Katalog Digital &amp; Custom</option>
+              <option value="Konsultasi kebutuhan khusus">Konsultasi kebutuhan khusus</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="catatan">Ceritakan kebutuhan Anda</label><textarea id="catatan" name="catatan" rows="5" placeholder="Contoh: ingin membuat website untuk usaha kuliner..."></textarea></div>
+          <button type="submit" class="btn-primary">Kirim via WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 SEVENORA — Seven Minds, One Digital Vision.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
