@@ -62,8 +62,8 @@ main {
 }
 
 .logo-img {
-  height: 46px;
-  width: 46px;
+  height: 64px;
+  width: 64px;
   object-fit: cover;
   border-radius: 10px;
   border: 1.5px solid rgba(56, 189, 248, 0.45);
@@ -433,7 +433,7 @@ footer {
     flex-direction: column;
     background: var(--warna-utama);
     position: absolute;
-    top: 70px;
+    top: 88px;
     right: 0;
     width: 100%;
     padding: 20px;
