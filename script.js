@@ -62,13 +62,13 @@ const DATA_SEVENNORA = {
   ],
 
   anggotaTim: [
-    { foto: "", inisial: "A1", nama: "Shafira", peran: "Project Manager" },
-    { foto: "", inisial: "A2", nama: "Nasywa ", peran: "UI/UX Designer" },
-    { foto: "", inisial: "A3", nama: "Reza", peran: "Frontend Developer" },
-    { foto: "", inisial: "A4", nama: "Dzulfikar", peran: "Backend Developer" },
-    { foto: "", inisial: "A5", nama: "Susan ", peran: "Content & Copywriter" },
-    { foto: "", inisial: "A6", nama: "Kiran ", peran: "Quality Assurance" },
-    { foto: "", inisial: "A7", nama: "Almaira ", peran: "Marketing & Client Relations" }
+    { foto: "images/shafira.jpeg", inisial: "A1", nama: "Shafira", peran: "Project Manager" },
+    { foto: "images/nasywa.jpeg", inisial: "A2", nama: "Nasywa ", peran: "UI/UX Designer" },
+    { foto: "images/reza.jpeg", inisial: "A3", nama: "Reza", peran: "Frontend Developer" },
+    { foto: "images/dzulfikar.jpeg", inisial: "A4", nama: "Dzulfikar", peran: "Backend Developer" },
+    { foto: "images/sausan.jpeg", inisial: "A5", nama: "Sausan", peran: "Content & Copywriter" },
+    { foto: "images/kiran.jpeg", inisial: "A6", nama: "Kiran ", peran: "Quality Assurance" },
+    { foto: "images/almaira.jpeg", inisial: "A7", nama: "Almaira ", peran: "Marketing & Client Relations" }
   ]
 };
 
